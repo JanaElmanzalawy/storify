@@ -1,0 +1,12 @@
+
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+server/storage.db
+*.sqlite
+*.sqlite3
+.DS_Store
+server/storage.db-shm
+server/storage.db-wal
