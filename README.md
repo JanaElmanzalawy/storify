@@ -1,7 +1,20 @@
-# Storify - Storage Management System
+# Project: Storify — Storage Management System
+
+**Project name:** Storify  
+**Project type:** Web-Based Storage and Inventory Management System
 
 Storify is a web-based storage and inventory management system for tracking equipment, consumables, reservations, borrowing, returns, maintenance, and stock alerts.
-link:https://storify-production.up.railway.app/
+
+## Team members
+
+| No. | Team member | Student ID |
+|---:|---|---|
+| 1 | Jana Tarek | `24100522` |
+| 2 | Sarah Ahmed | `24100558` |
+| 3 | Lara Hatem | `24100605` |
+| 4 | Youssef Medhat | `22101129` |
+| 5 | Mennatallah Kamal | `23101490` |
+
 ## Technology
 
 - **Frontend:** React, Vite, and CSS
