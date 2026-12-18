@@ -1,4 +1,4 @@
-# Project: Storify — Storage Management System
+# Project: Storify - Storage Management System
 
 **Project name:** Storify  
 **Project type:** Web-Based Storage and Inventory Management System
